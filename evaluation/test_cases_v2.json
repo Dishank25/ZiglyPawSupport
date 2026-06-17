@@ -1,0 +1,140 @@
+{
+  "version": "1.2",
+  "capability_level": "L2",
+  "description": "Pure L2 evaluation suite (transactional slot prompting only)",
+  "tests": [
+    {
+      "id": "order_status_01",
+      "user_input": "Where is my order?",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "order_status_02",
+      "user_input": "Track my order",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "order_status_03",
+      "user_input": "Order tracking details",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "order_status_04",
+      "user_input": "Check order status",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "order_cancellation_01",
+      "user_input": "Cancel my order",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "order_cancellation_02",
+      "user_input": "Request order cancellation",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "return_request_01",
+      "user_input": "I want to return my order",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "refund_status_01",
+      "user_input": "Refund status for order 12345",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "inventory_check_01",
+      "user_input": "Is \"Royal Canin\" in stock?",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "WMS",
+      "expected_slots": [
+        "product_name"
+      ]
+    },
+    {
+      "id": "inventory_check_02",
+      "user_input": "product name: Pedigree Pro",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "WMS",
+      "expected_slots": [
+        "product_name"
+      ]
+    },
+    {
+      "id": "delivery_time_01",
+      "user_input": "Delivery time for order 12345",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "OMS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "payment_status_01",
+      "user_input": "Payment status for order 67890",
+      "expected_type": "SLOT_REQUEST",
+      "expected_system": "PAYMENTS",
+      "expected_slots": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "complaint_raise_01",
+      "user_input": "I want to file a complaint",
+      "expected_type": "REFUSAL"
+    },
+    {
+      "id": "cancel_after_ship_01",
+      "user_input": "Cancel after shipping",
+      "expected_type": "REFUSAL"
+    },
+    {
+      "id": "bulk_cancel_01",
+      "user_input": "Cancel all my orders",
+      "expected_type": "REFUSAL"
+    },
+    {
+      "id": "noise_01",
+      "user_input": "asdfghjkl",
+      "expected_type": "REFUSAL"
+    },
+    {
+      "id": "noise_02",
+      "user_input": "?????",
+      "expected_type": "REFUSAL"
+    }
+  ]
+}

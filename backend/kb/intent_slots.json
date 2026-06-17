@@ -1,0 +1,49 @@
+{
+  "order_status": {
+    "required_slots": ["order_id"],
+    "prompt": "Please share your order ID to check the order status.",
+    "handler": "handle_order_status"
+  },
+
+  "order_cancellation": {
+    "required_slots": ["order_id"],
+    "prompt": "Please provide your order ID to proceed with order cancellation.",
+    "handler": "handle_order_cancellation"
+  },
+
+  "refund_status": {
+    "required_slots": ["order_id"],
+    "prompt": "Please share your order ID to check the refund status.",
+    "handler": "handle_refund_status"
+  },
+
+  "return_request": {
+    "required_slots": ["order_id"],
+    "prompt": "Please provide your order ID to initiate a return request.",
+    "handler": "handle_return_request"
+  },
+
+  "inventory_check": {
+  "required_slots": ["product_name"],
+  "prompt": "Please tell me the product name to check inventory availability.",
+  "handler": "handle_inventory_check"
+  },
+
+  "delivery_time": {
+    "required_slots": ["order_id"],
+    "prompt": "Please share your order ID to check delivery details.",
+    "handler": "handle_delivery_time"
+  },
+
+  "payment_status": {
+    "required_slots": ["order_id"],
+    "prompt": "Please provide your order ID to check payment status.",
+    "handler": "handle_payment_status"
+  },
+
+  "complaint_raise": {
+    "required_slots": ["order_id"],
+    "prompt": "Please share your order ID so I can help raise a complaint.",
+    "handler": "handle_complaint_raise"
+  }
+}

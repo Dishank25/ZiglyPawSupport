@@ -1,0 +1,86 @@
+{
+  "order_status": {
+    "question": "Where is my order?",
+    "answer": "You can check your order status using your order ID or registered mobile number."
+  },
+  "delivery_time": {
+    "question": "How long does delivery take?",
+    "answer": "Orders are usually delivered within 3–5 business days, depending on your location and product availability."
+  },
+  "order_delay": {
+    "question": "My order is delayed. What should I do?",
+    "answer": "If your order has not arrived within the expected delivery timeline, it may be delayed."
+  },
+  "order_cancellation": {
+    "question": "Can I cancel my order?",
+    "answer": "Orders can be canceled before they are processed or shipped."
+  },
+  "cancel_after_ship": {
+    "question": "What happens if I cancel after my order is shipped?",
+    "answer": "If your order has already been shipped, you may need to follow the return process after delivery."
+  },
+  "return_policy": {
+    "question": "What is your return policy?",
+    "answer": "Customers can return eligible products within 30 days of delivery. Items must be unused, in original packaging, and in resalable condition. Certain items may not be eligible due to hygiene or product guidelines."
+  },
+  "return_process": {
+    "question": "How can I initiate a return?",
+    "answer": "Returns can be initiated for eligible orders."
+  },
+  "return_eligibility": {
+    "question": "Are all products eligible for return?",
+    "answer": "Some products may not be eligible for return due to hygiene, safety, or product-specific restrictions."
+  },
+  "refund_timeline": {
+    "question": "When will I receive my refund?",
+    "answer": "Once the returned item is received and verified, refunds are processed within 5 business days and credited to the original payment method."
+  },
+  "payment_success_not_confirmed": {
+    "question": "My payment was successful but the order is not confirmed. What should I do?",
+    "answer": "Payment status can be verified for this issue."
+  },
+  "payment_failed_deducted": {
+    "question": "My payment failed but money was deducted. What should I do?",
+    "answer": "Payment status can be verified and a ticket can be raised with the finance team if needed."
+  },
+  "payment_methods": {
+    "question": "What payment methods are accepted?",
+    "answer": "Zigly accepts multiple online payment methods available at checkout."
+  },
+  "inventory_check": {
+    "question": "Is a product currently in stock?",
+    "answer": "Product availability is displayed on the product page."
+  },
+  "restock_info": {
+    "question": "Will an out-of-stock product be available again?",
+    "answer": "Availability depends on supply and demand. You can check the product page."
+  },
+  "breed_specific_products": {
+    "question": "Do you have breed-specific products?",
+    "answer": "Yes, Zigly offers curated breed-specific food and accessories. Customer support can help you choose the right product."
+  },
+  "grooming_services": {
+    "question": "How do I book grooming services?",
+    "answer": "You can book grooming services via the Zigly app, website, or customer support."
+  },
+  "vet_services": {
+    "question": "Do you offer vet services?",
+    "answer": "Yes, Zigly provides vet consultation services. Support can help you schedule appointments and share service details."
+  },
+  "store_opening": {
+    "question": "When is the new Zigly store opening?",
+    "answer": "Store opening dates vary by location. Customer support can provide the latest updates if available."
+  },
+  "home_delivery": {
+    "question": "Do you offer home delivery?",
+    "answer": "Yes, Zigly offers home delivery via its Pet Care Centers with no surge pricing or convenience fees."
+  },
+  "customer_support": {
+    "question": "How can I contact Zigly customer support?",
+    "answer": "You can reach Zigly support through the contact options on the website or app."
+  },
+  "complaint_resolution": {
+    "question": "How long does it take to resolve a complaint?",
+    "answer": "Resolution time depends on the issue. Support will keep you informed throughout the process."
+  }
+}

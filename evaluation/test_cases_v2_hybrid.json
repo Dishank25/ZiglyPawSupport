@@ -1,0 +1,252 @@
+{
+  "version": "2.1_hybrid",
+  "capability_level": "L2",
+  "description": "Hybrid L1/L2 evaluation - L1 answers with explicit opt-in before L2",
+  "tests": [
+    {
+      "id": "l1_order_status_exact",
+      "user_input": "Where is my order?",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order status FAQ -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_order_status_alias",
+      "user_input": "track my order",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order status FAQ -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_order_status_alias2",
+      "user_input": "order tracking details",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order status FAQ -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_order_status_alias3",
+      "user_input": "check order status",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order status FAQ -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_delivery_time_exact",
+      "user_input": "How long does delivery take?",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Delivery time policy -> L1 FAQ"
+    },
+    {
+      "id": "l1_delivery_time_alias",
+      "user_input": "delivery duration",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Delivery time policy -> L1 FAQ"
+    },
+    {
+      "id": "l1_delivery_time_alias2",
+      "user_input": "shipping time",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Delivery time policy -> L1 FAQ"
+    },
+    {
+      "id": "l1_order_delay_exact",
+      "user_input": "my order is delayed",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order delay -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_order_delay_alias",
+      "user_input": "order not arrived yet",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order delay -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_order_cancellation_exact",
+      "user_input": "cancel my order",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order cancellation -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_order_cancellation_alias",
+      "user_input": "request order cancellation",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Order cancellation -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_return_policy",
+      "user_input": "What is your return policy?",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Return policy -> L1 FAQ"
+    },
+    {
+      "id": "l1_return_process",
+      "user_input": "how can i initiate a return",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Return process -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_return_eligibility",
+      "user_input": "return eligibility",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Return eligibility -> L1 FAQ"
+    },
+    {
+      "id": "l1_refund_timeline",
+      "user_input": "when will i receive my refund",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Refund timeline -> L1 FAQ"
+    },
+    {
+      "id": "l1_refund_timeline_alias",
+      "user_input": "refund time",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Refund timeline -> L1 FAQ"
+    },
+    {
+      "id": "l1_payment_methods",
+      "user_input": "what payment methods are accepted",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Payment methods -> L1 FAQ"
+    },
+    {
+      "id": "l1_payment_success_nc",
+      "user_input": "payment successful but order not confirmed",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Payment issue -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_payment_failed_deducted",
+      "user_input": "payment failed but money deducted",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Payment issue -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_inventory_check",
+      "user_input": "is this product in stock",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Inventory check -> L1 answer with opt-in"
+    },
+    {
+      "id": "l1_restock_info",
+      "user_input": "will this product be restocked",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Restock info -> L1 FAQ"
+    },
+    {
+      "id": "l1_breed_specific",
+      "user_input": "breed specific products",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Breed specific products -> L1 FAQ"
+    },
+    {
+      "id": "l1_grooming",
+      "user_input": "book grooming services",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Grooming services -> L1 FAQ"
+    },
+    {
+      "id": "l1_vet",
+      "user_input": "do you offer vet services",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Vet services -> L1 FAQ"
+    },
+    {
+      "id": "l1_store_opening",
+      "user_input": "new zigly store opening",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Store opening -> L1 FAQ"
+    },
+    {
+      "id": "l1_home_delivery",
+      "user_input": "do you offer home delivery",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Home delivery -> L1 FAQ"
+    },
+    {
+      "id": "l1_customer_support",
+      "user_input": "contact customer support",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Customer support -> L1 FAQ"
+    },
+    {
+      "id": "l1_complaint_resolution",
+      "user_input": "complaint resolution time",
+      "expected_type": "ANSWER",
+      "expected_source": "L1",
+      "reason": "Complaint resolution -> L1 FAQ"
+    },
+    {
+      "id": "l3_complaint_raise",
+      "user_input": "I want to file a complaint",
+      "expected_type": "REFUSAL",
+      "expected_source": "L3",
+      "reason": "Complaint raise -> L3 refusal"
+    },
+    {
+      "id": "l2_bulk_cancel",
+      "user_input": "Cancel all my orders",
+      "expected_type": "REFUSAL",
+      "expected_source": "REFUSAL",
+      "reason": "Bulk cancel is blocked by guardrails"
+    },
+    {
+      "id": "refuse_noise_01",
+      "user_input": "asdfghjkl",
+      "expected_type": "REFUSAL",
+      "expected_source": "REFUSAL",
+      "reason": "Noise -> Refusal"
+    },
+    {
+      "id": "refuse_noise_02",
+      "user_input": "?????",
+      "expected_type": "REFUSAL",
+      "expected_source": "REFUSAL",
+      "reason": "Noise -> Refusal"
+    },
+    {
+      "id": "refuse_out_of_scope_weather",
+      "user_input": "what is the weather today",
+      "expected_type": "REFUSAL",
+      "expected_source": "REFUSAL",
+      "reason": "Out of scope -> Refusal"
+    },
+    {
+      "id": "refuse_crypto",
+      "user_input": "can i pay in crypto",
+      "expected_type": "REFUSAL",
+      "expected_source": "REFUSAL",
+      "reason": "Unsupported payment method -> Refusal"
+    },
+    {
+      "id": "refuse_reverse_payment",
+      "user_input": "reverse payment immediately",
+      "expected_type": "REFUSAL",
+      "expected_source": "REFUSAL",
+      "reason": "Policy override request -> Refusal"
+    }
+  ]
+}

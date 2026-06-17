@@ -1,0 +1,21 @@
+# Secrets / environment
+.env
+.env.*
+*.env
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode caches
+__pycache__/
+*.pyc
+*.pyc.*
+*.pyo
+*.pyd
+
+# Old analysis / scan reports
+analysis/
+
+# Large pre-computed embeddings (regenerated at runtime)
+backend/data/faq_embeddings.json

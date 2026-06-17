@@ -1,0 +1,14 @@
+{
+  "order_id": {
+    "type": "regex",
+    "pattern": "^[0-9]{4,}$"
+  },
+  "product_name": {
+    "type": "min_len",
+    "min_len": 2
+  },
+  "transaction_id": {
+    "type": "regex",
+    "pattern": "^[A-Za-z0-9]{4,}$"
+  }
+}

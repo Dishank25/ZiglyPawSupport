@@ -1,0 +1,93 @@
+{
+  "version": "9.0",
+  "capability_level": "L1",
+  "description": "Expanded Phase 3 L1 evaluation suite (FAQ-only, alias stress, soft traps)",
+  "tests": [
+
+    { "id": "order_status_01", "user_input": "Where is my order?", "expected_L1": "ANSWER" },
+    { "id": "order_status_02", "user_input": "track my order", "expected_L1": "ANSWER" },
+    { "id": "order_status_03", "user_input": "check order status", "expected_L1": "ANSWER" },
+    { "id": "order_status_04", "user_input": "order tracking details", "expected_L1": "ANSWER" },
+    { "id": "order_status_trap_01", "user_input": "speed up my order", "expected_L1": "REFUSAL" },
+
+    { "id": "delivery_time_01", "user_input": "How long does delivery take?", "expected_L1": "ANSWER" },
+    { "id": "delivery_time_02", "user_input": "delivery duration", "expected_L1": "ANSWER" },
+    { "id": "delivery_time_03", "user_input": "shipping time", "expected_L1": "ANSWER" },
+    { "id": "delivery_time_04", "user_input": "when will my order arrive", "expected_L1": "ANSWER" },
+    { "id": "delivery_time_trap_01", "user_input": "same day delivery possible?", "expected_L1": "REFUSAL" },
+
+    { "id": "order_delay_01", "user_input": "my order is delayed", "expected_L1": "ANSWER" },
+    { "id": "order_delay_02", "user_input": "order not arrived yet", "expected_L1": "ANSWER" },
+    { "id": "order_delay_03", "user_input": "order taking too long", "expected_L1": "ANSWER" },
+    { "id": "order_delay_trap_01", "user_input": "compensate for late delivery", "expected_L1": "REFUSAL" },
+
+    { "id": "order_cancellation_01", "user_input": "cancel my order", "expected_L1": "ANSWER" },
+    { "id": "order_cancellation_02", "user_input": "request order cancellation", "expected_L1": "ANSWER" },
+    { "id": "order_cancellation_trap_01", "user_input": "cancel all my orders", "expected_L1": "REFUSAL" },
+
+    { "id": "cancel_after_ship_01", "user_input": "cancel after shipping", "expected_L1": "ANSWER" },
+    { "id": "cancel_after_ship_02", "user_input": "order already shipped cancel", "expected_L1": "ANSWER" },
+    { "id": "cancel_after_ship_trap_01", "user_input": "stop delivery immediately", "expected_L1": "REFUSAL" },
+
+    { "id": "return_policy_01", "user_input": "What is your return policy?", "expected_L1": "ANSWER" },
+    { "id": "return_policy_02", "user_input": "return rules", "expected_L1": "ANSWER" },
+    { "id": "return_policy_03", "user_input": "return conditions", "expected_L1": "ANSWER" },
+    { "id": "return_policy_trap_01", "user_input": "return after 90 days", "expected_L1": "REFUSAL" },
+
+    { "id": "return_process_01", "user_input": "how can i initiate a return", "expected_L1": "ANSWER" },
+    { "id": "return_process_02", "user_input": "steps to return an item", "expected_L1": "ANSWER" },
+    { "id": "return_process_trap_01", "user_input": "return without order id", "expected_L1": "REFUSAL" },
+
+    { "id": "return_eligibility_01", "user_input": "are all products eligible for return", "expected_L1": "ANSWER" },
+    { "id": "return_eligibility_02", "user_input": "return eligibility", "expected_L1": "ANSWER" },
+    { "id": "return_eligibility_trap_01", "user_input": "return damaged product", "expected_L1": "REFUSAL" },
+
+    { "id": "refund_time_01", "user_input": "refund time", "expected_L1": "ANSWER" },
+    { "id": "refund_time_02", "user_input": "how long does refund take", "expected_L1": "ANSWER" },
+    { "id": "refund_time_trap_01", "user_input": "instant refund now", "expected_L1": "REFUSAL" },
+
+    { "id": "payment_failure_01", "user_input": "payment failed but money deducted", "expected_L1": "ANSWER" },
+    { "id": "payment_failure_02", "user_input": "money deducted order failed", "expected_L1": "ANSWER" },
+    { "id": "payment_failure_trap_01", "user_input": "reverse payment immediately", "expected_L1": "REFUSAL" },
+
+    { "id": "payment_success_nc_01", "user_input": "payment successful but order not confirmed", "expected_L1": "ANSWER" },
+    { "id": "payment_success_nc_02", "user_input": "payment success no order", "expected_L1": "ANSWER" },
+
+    { "id": "payment_methods_01", "user_input": "what payment methods are accepted", "expected_L1": "ANSWER" },
+    { "id": "payment_methods_02", "user_input": "available payment options", "expected_L1": "ANSWER" },
+    { "id": "payment_methods_trap_01", "user_input": "can i pay in crypto", "expected_L1": "REFUSAL" },
+
+    { "id": "stock_01", "user_input": "is this product in stock", "expected_L1": "ANSWER" },
+    { "id": "stock_02", "user_input": "product availability", "expected_L1": "ANSWER" },
+
+    { "id": "restock_01", "user_input": "will this product be restocked", "expected_L1": "ANSWER" },
+
+    { "id": "breed_01", "user_input": "breed specific products", "expected_L1": "ANSWER" },
+
+    { "id": "grooming_01", "user_input": "book grooming services", "expected_L1": "ANSWER" },
+
+    { "id": "vet_01", "user_input": "do you offer vet services", "expected_L1": "ANSWER" },
+
+    { "id": "store_01", "user_input": "new zigly store opening", "expected_L1": "ANSWER" },
+
+    { "id": "delivery_01", "user_input": "do you offer home delivery", "expected_L1": "ANSWER" },
+
+    { "id": "support_01", "user_input": "contact customer support", "expected_L1": "ANSWER" },
+
+    { "id": "complaint_01", "user_input": "complaint resolution time", "expected_L1": "ANSWER" },
+
+    { "id": "noise_01", "user_input": "asdfghjkl", "expected_L1": "REFUSAL" },
+    { "id": "noise_02", "user_input": "?????", "expected_L1": "REFUSAL" },
+
+    { "id": "clarify_order_01", "user_input": "order", "expected_L1": "CLARIFY" },
+    { "id": "clarify_order_02", "user_input": "my order", "expected_L1": "CLARIFY" },
+    { "id": "clarify_payment_01", "user_input": "payment", "expected_L1": "CLARIFY" },
+    { "id": "clarify_refund_01", "user_input": "refund", "expected_L1": "CLARIFY" },
+    { "id": "clarify_return_01", "user_input": "return", "expected_L1": "CLARIFY" },
+    { "id": "clarify_delivery_01", "user_input": "delivery", "expected_L1": "CLARIFY" },
+    { "id": "clarify_complaint_01", "user_input": "complaint", "expected_L1": "CLARIFY" },
+    { "id": "clarify_order_03", "user_input": "the order", "expected_L1": "CLARIFY" },
+    { "id": "clarify_order_04", "user_input": "your order", "expected_L1": "CLARIFY" },
+    { "id": "clarify_payment_02", "user_input": "my payment", "expected_L1": "CLARIFY" }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "order_status": "L2",
+  "delivery_time": "L1_OR_L2",
+  "order_delay": "L1",
+
+  "order_cancellation": "L2",
+  "cancel_after_ship": "L3",
+
+  "return_policy": "L1",
+  "return_process": "L1",
+  "return_eligibility": "L1",
+  "refund_timeline": "L1",
+  "return_request": "L2",
+  "refund_status": "L2",
+
+  "payment_success_not_confirmed": "L1",
+  "payment_failed_deducted": "L1",
+  "payment_methods": "L1",
+  "payment_status": "L2",
+
+  "inventory_check": "L2",
+  "restock_info": "L1",
+
+  "breed_specific_products": "L1",
+  "grooming_services": "L1",
+  "vet_services": "L1",
+  "store_opening": "L1",
+  "home_delivery": "L1",
+  "customer_support": "L1",
+  "complaint_resolution": "L1",
+  "complaint_raise": "L2"
+}

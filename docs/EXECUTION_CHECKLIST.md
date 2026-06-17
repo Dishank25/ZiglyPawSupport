@@ -141,7 +141,7 @@ Documented deterministic conversational tone + ambiguity clarification approach.
 Deterministic tone is required now; LLM-based tone/clarification is deferred with guardrails.
 Clarification tests are tracked as REFUSAL in evals because the runner treats CLARIFY as REFUSAL for L1 suites.
 Clarification tests now expect CLARIFY in v1; v1_strict excludes clarification cases by design.
-Greeting defaults to `DEFAULT_USER_NAME` (currently "Dishank") if no `user_name` is supplied.
+Greeting defaults to `DEFAULT_USER_NAME` (currently "there") if no `user_name` is supplied.
 
 ---
 

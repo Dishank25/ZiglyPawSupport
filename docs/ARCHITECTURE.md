@@ -43,7 +43,7 @@ This section calls out where the system design is ahead of current implementatio
 - Why: Stable, auditable source of truth for answers.
 - How: Canonical FAQs, aliases, capabilities, intent slots, slot validations, embeddings.
 - When: Always in use; expansion in Phase 3 with batch governance.
-- Where: `backend/kb/canonical_faqs.json`, `backend/kb/faq_aliases.json`, `backend/kb/faq_capabilities.json`, `backend/kb/intent_slots.json`, `backend/kb/slot_validations.json`, `backend/kb/faq_embeddings.json`.
+- Where: `backend/kb/canonical_faqs.json`, `backend/kb/faq_aliases.json`, `backend/kb/faq_capabilities.json`, `backend/kb/intent_slots.json`, `backend/kb/slot_validations.json`, `backend/data/faq_embeddings.json`.
 
 ## LLM Layer
 - What: Rephrase and last-resort intent detection.
@@ -72,7 +72,7 @@ Note: A stricter JSON-only LLM intent prompt (OUT_OF_SCOPE for ambiguous/multi-i
 - Why: Provide a human, supportive tone without introducing LLM risk or instability.
 - How: Use fixed templates per response type (ANSWER, SLOT_REQUEST, SYSTEM_RESPONSE, REFUSAL, CLARIFY).
 - When: Right before responses are returned to the UI (post-routing, pre-response).
-- Where: To be implemented in `backend/rag/rag_service.py` (response formatting layer).
+- Where: Implemented in `backend/rag/rag_service.py` (response formatting layer).
 Future note: After stability gates and policy approval, this layer may be upgraded to LLM-based tone generation with strict guardrails and test coverage.
 
 ## Ambiguity Clarification Layer (Deterministic)
@@ -80,7 +80,7 @@ Future note: After stability gates and policy approval, this layer may be upgrad
 - Why: Prevent incorrect assumptions and improve user trust.
 - How: Trigger on short inputs, generic keywords, or low confidence; return a fixed clarification menu.
 - When: Before L1 retrieval (so we don't guess).
-- Where: To be implemented in `backend/rag/rag_service.py` (or a pre-router helper).
+- Where: Implemented in `backend/rag/rag_service.py` (or a pre-router helper).
 Rule: If input is out-of-scope, refuse with a support path. If in-scope but unclear, clarify.
 Future note: Clarification prompts can be LLM-generated later, but only with guardrails and regression tests.
 

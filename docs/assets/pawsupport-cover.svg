@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-labelledby="title desc">
+  <title id="title">PawSupport</title>
+  <desc id="desc">FAQ routing for pet care, illustrated by a glass paw-print tile floating over a stack of indexed knowledge cards. A signal travels along the routing trace.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2=".55" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0d1123"/><stop offset=".62" stop-color="#13132f"/><stop offset="1" stop-color="#101426"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7566ed" stop-opacity=".43"/><stop offset=".62" stop-color="#403898" stop-opacity=".18"/><stop offset="1" stop-color="#23223f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#e6e4ff"/><stop offset=".22" stop-color="#a89bf4"/><stop offset=".68" stop-color="#8078ce"/><stop offset="1" stop-color="#4e598e"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".3">
+      <stop stop-color="#554992"/><stop offset=".53" stop-color="#3e3669"/><stop offset="1" stop-color="#91dce7"/>
+    </linearGradient>
+    <linearGradient id="sheet" x2="1" y2="1">
+      <stop stop-color="#8276d6"/><stop offset=".5" stop-color="#413a79"/><stop offset="1" stop-color="#2f455e"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".85" y2="1">
+      <stop stop-color="#22263d"/><stop offset="1" stop-color="#343c60"/>
+    </linearGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8795b8" opacity=".22"/></pattern>
+    <g id="card">
+      <path d="M -129 -4 Q -139 1 -129 7 L -10 64 Q 0 69 10 64 L 129 7 Q 139 1 129 -4 L 10 -61 Q 0 -66 -10 -61 Z" fill="url(#sheet)" stroke="#9a91dd" stroke-width="1.4"/>
+      <path d="M -135 1 Q -135 4 -129 7 L -10 64 Q 0 69 10 64 L 129 7 Q 135 4 135 1 L 135 8 Q 134 11 129 14 L 10 71 Q 0 76 -10 71 L -129 14 Q -135 11 -135 8Z" fill="url(#edge)" stroke="#706baf" stroke-width=".7"/>
+    </g>
+    <g id="pad" fill="url(#ink)" stroke="#514e80" stroke-width="1.4">
+      <path d="M -34 10 C -31 0 -22 -6 -15 -14 C -6 -24 7 -23 15 -13 C 22 -5 32 0 35 10 C 39 24 24 30 13 25 C 4 21 -4 21 -13 25 C -26 30 -39 24 -34 10Z"/>
+      <ellipse cx="-39" cy="-16" rx="9" ry="15" transform="rotate(-31 -39 -16)"/>
+      <ellipse cx="-15" cy="-36" rx="10" ry="16" transform="rotate(-14 -15 -36)"/>
+      <ellipse cx="13" cy="-37" rx="10" ry="16" transform="rotate(13 13 -37)"/>
+      <ellipse cx="38" cy="-17" rx="9" ry="15" transform="rotate(29 38 -17)"/>
+    </g>
+  </defs>
+  <style>
+    .signal {stroke-dasharray:28 575;stroke-dashoffset:21;opacity:.85}
+    @media (prefers-reduced-motion: no-preference) {
+      .signal {animation:route 4.8s ease-in-out 1 both}
+      .top-card {animation:float 4.8s ease-in-out 1}
+      @keyframes route {0% {stroke-dashoffset:21;opacity:.45} 80%,100% {stroke-dashoffset:-525;opacity:.85}}
+      @keyframes float {0%,100% {transform:translateY(0)} 48% {transform:translateY(-6px)}}
+    }
+  </style>
+  <rect width="1200" height="392" rx="20" fill="url(#back)"/>
+  <ellipse cx="882" cy="186" rx="350" ry="204" fill="url(#glow)"/>
+  <path d="M 676 12 H 1184 V 376 H 634 Z" fill="url(#dots)"/>
+  <g fill="none" stroke="#586583" stroke-linejoin="round">
+    <path d="M 1105 57 l -66 32 -28 -14 -39 19" opacity=".38"/>
+    <path d="M 766 65 l -61 29 23 12 -61 30" opacity=".37"/>
+    <path d="M 1168 194 l -64 31 -32 -15 -48 24" opacity=".48"/>
+    <path d="M 1072 351 l -65 -31 45 -22" opacity=".45"/>
+    <path d="M 733 313 l -38 18 -62 -30 -26 13" opacity=".38"/>
+  </g>
+  <g fill="#a5b7d6"><circle cx="1105" cy="57" r="2.5"/><circle cx="667" cy="136" r="2.5"/><circle cx="1072" cy="351" r="2.5"/></g>
+  <path d="M 650 261 L 694 240 L 742 263 L 803 234 L 848 256 L 1016 176 L 1052 193 L 1120 160" fill="none" stroke="#8582be" stroke-width="2"/>
+  <path class="signal" d="M 650 261 L 694 240 L 742 263 L 803 234 L 848 256 L 1016 176 L 1052 193 L 1120 160" fill="none" stroke="#9bf6ed" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#a7f6ef" stroke="#21304b" stroke-width="2"><circle cx="650" cy="261" r="5"/><circle cx="1120" cy="160" r="5"/></g>
+  <ellipse cx="890" cy="301" rx="122" ry="22" fill="#090d1a" opacity=".65"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(887 0)">
+    <use href="#card" xlink:href="#card" y="233"/>
+    <use href="#card" xlink:href="#card" y="212"/>
+    <use href="#card" xlink:href="#card" y="191"/>
+    <g class="top-card"><g transform="translate(0 150)">
+      <path d="M -135 0 L -135 9 Q -134 13 -126 17 L -11 73 Q 0 78 11 73 L 126 17 Q 134 13 135 9 L 135 0 L 0 56 Z" fill="url(#edge)" stroke="#9e99e6" stroke-width="1.3"/>
+      <path d="M -128 -5 Q -141 1 -128 7 L -10 64 Q 0 69 10 64 L 128 7 Q 141 1 128 -5 L 10 -62 Q 0 -67 -10 -62 Z" fill="url(#face)" stroke="#dbe2ff" stroke-width="2"/>
+      <path d="M -109 0 L -2 -51 Q 0 -52 3 -51 L 110 0 L 3 52 Q 0 53 -3 52 Z" fill="none" stroke="#e2eaff" opacity=".45"/>
+      <use href="#pad" xlink:href="#pad" transform="matrix(.87 -.41 .82 .42 3 2)"/>
+    </g></g>
+  </g>
+  <g fill="#eaeefb" font-family="Inter, Arial, sans-serif">
+    <path d="M 64 108 H 111" fill="none" stroke="#91e8e1" stroke-width="4"/>
+    <text x="62" y="211" font-weight="700" font-size="86" letter-spacing="-4.8">PawSupport</text>
+    <text x="66" y="266" fill="#b9c4e0" font-size="32" letter-spacing="-.4">FAQ routing for pet care</text>
+  </g>
+</svg>
+

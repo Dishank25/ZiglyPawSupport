@@ -1,6 +1,10 @@
+![Zigly PawSupport · FAQ routing for pet care](docs/assets/pawsupport-cover.svg)
+
 # Zigly PawSupport
 
 **A containment-first, multi-layer customer support chatbot (deterministic FAQ routing + guarded LLM rephrasing).**
+
+[Trace an FAQ through the router](backend/rag/l1_router.py) · [Inspect the offline evaluation](evaluation/run_evaluation.py) · [Run it locally](#setup--run)
 
 ## Overview
 
@@ -136,3 +140,4 @@ Deeper docs live in [`docs/`](docs/):
 ## Scope & status
 
 This is a **portfolio / educational project**, not production software. In particular, the **L2 transactional handlers (CRM / OMS / Payments / WMS) are mock implementations** that return deterministic canned responses — real API integration is a future phase. Session state is in-memory only, there is no rate limiting or durable logging, and CORS is open for local development. The focus here is the *design*: containment-first routing, layered guardrails, and a rigorous evaluation harness.
+
